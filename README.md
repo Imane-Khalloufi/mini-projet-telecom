@@ -12,6 +12,8 @@ L'accès au canal s'effectue en MF-TDMA, combinant un multiplexage temporel (TDM
 * **Utilisateur 2 :** Transmission dans le slot 5 avec une fréquence porteuse F2 = 45 kHz et une modulation 8-PSK.
 * **Mise en forme :** Filtre en racine de cosinus surélevé avec un roll-off de 0,2 pour les deux signaux.
 
+![slot](photo/deux-messages-sur-differents-slots.png)
+
 ## Fichiers du Dépôt
 
 * `mini_projet.m` : Script principal (Mission 1) générant le signal MF-TDMA global. Il place les messages des deux utilisateurs dans leurs slots et bandes de fréquences respectifs.
