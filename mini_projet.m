@@ -125,7 +125,7 @@ ylabel('Somme de Diracs pondérés2')
 title(['Suréchantillonnage à Ns2 = ', num2str(Ns2)])
 % Réponse impulsionnelle en racine de cosinus surélevé 
 
-h2= rcosdesign(roll_off,10,Ns1); 
+h2= rcosdesign(roll_off,10,Ns2); 
 
 % Calcul de la réponse en fréquence
 H2=fft(h2,256);
@@ -169,7 +169,7 @@ figure
 plot(t,x1t)
 xlabel('Temps')
 ylabel('message1')
-title('message1 transmis dans sosn slot')
+title('message1 transmis dans son slot')
 % 
 figure
 
@@ -178,7 +178,7 @@ plot(t,x2t,'r-')
 
 xlabel('Temps')
 ylabel('message2')
-title('message2 transmis dans sosn slot')
+title('message2 transmis dans son slot')
 % 
 figure
 %Q-5
@@ -187,7 +187,7 @@ xt=x1t+x2t;
 plot(t,xt,'g-')
 xlabel('Temps')
 ylabel('somme')
-title('somme des messages chacun transmis dans sosn slot')
+title('somme des messages, chacun transmis dans son slot')
 % 
 
 
